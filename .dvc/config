@@ -1,0 +1,5 @@
+[core]
+    remote = s3storage
+['remote "s3storage"']
+    url = s3://accounting-fraud-dvc-sowrabh
+    region = eu-north-1
