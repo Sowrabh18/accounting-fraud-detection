@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+    - path: data/raw/data_FraudDetection_JAR2020.csv
+      hash: md5
+      md5: 7cfd7eda217b32bf38db29db1a89c4f8
+      size: 47782071
+    - path: src/preprocess.py
+      hash: md5
+      md5: 66701343d8c476298260ac6f21d04bf0
+      size: 1281
+    outs:
+    - path: data/processed/clean.csv
+      hash: md5
+      md5: 3db4c2d886b8b4507b55ab0bb714df29
+      size: 49795963

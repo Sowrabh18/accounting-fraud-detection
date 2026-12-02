@@ -1,0 +1,8 @@
+stages:
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+      - data/raw/data_FraudDetection_JAR2020.csv
+      - src/preprocess.py
+    outs:
+      - data/processed/clean.csv
