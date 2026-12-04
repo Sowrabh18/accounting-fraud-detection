@@ -1,0 +1,4 @@
+split:
+  train_end_year: 2001
+  test_start_year: 2003
+  test_end_year: 2008

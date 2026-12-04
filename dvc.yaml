@@ -6,3 +6,14 @@ stages:
       - src/preprocess.py
     outs:
       - data/processed/clean.csv
+
+  split:
+    cmd: python src/split.py
+    deps:
+      - data/processed/clean.csv
+      - src/split.py
+    params:
+      - split
+    outs:
+      - data/processed/train.csv
+      - data/processed/test.csv

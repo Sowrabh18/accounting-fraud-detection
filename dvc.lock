@@ -16,3 +16,29 @@ stages:
       hash: md5
       md5: 3db4c2d886b8b4507b55ab0bb714df29
       size: 49795963
+  split:
+    cmd: python src/split.py
+    deps:
+    - path: data/processed/clean.csv
+      hash: md5
+      md5: 3db4c2d886b8b4507b55ab0bb714df29
+      size: 49795963
+    - path: src/split.py
+      hash: md5
+      md5: 8b69fef8641675d4e41900cd0ae7caa0
+      size: 1755
+    params:
+      params.yaml:
+        split:
+          train_end_year: 2001
+          test_start_year: 2003
+          test_end_year: 2008
+    outs:
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 736a86ab9dcd4284934902bc5eccd0a3
+      size: 12037254
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 813f218a3e1a346565d8191bd3fd26c5
+      size: 24392480
