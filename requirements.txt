@@ -8,3 +8,4 @@ dvc[s3]
 pyyaml
 mlflow
 xgboost
+shap
