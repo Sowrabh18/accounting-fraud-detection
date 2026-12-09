@@ -17,3 +17,26 @@ stages:
     outs:
       - data/processed/train.csv
       - data/processed/test.csv
+
+  train:
+    cmd: python -m src.train
+    deps:
+      - data/processed/train.csv
+      - src/train.py
+      - src/features.py
+    params:
+      - train
+    outs:
+      - models/model.pkl
+
+  evaluate:
+    cmd: python -m src.evaluate_model
+    deps:
+      - data/processed/test.csv
+      - models/model.pkl
+      - src/evaluate_model.py
+      - src/evaluate.py
+      - src/features.py
+    metrics:
+      - reports/metrics.json:
+          cache: false

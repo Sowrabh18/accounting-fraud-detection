@@ -2,3 +2,10 @@ split:
   train_end_year: 2001
   test_start_year: 2003
   test_end_year: 2008
+
+train:
+  n_estimators: 300
+  min_samples_leaf: 10
+  max_features: log2
+  max_depth: 10
+  random_state: 42
