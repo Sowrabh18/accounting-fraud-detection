@@ -10,3 +10,5 @@ mlflow
 xgboost
 shap
 joblib
+fastapi
+uvicorn
