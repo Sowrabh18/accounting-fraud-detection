@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 import joblib
@@ -7,7 +8,7 @@ from pydantic import BaseModel
 
 from src.features import ALL_FEATURES
 
-MODEL_PATH = Path("models/model.pkl")
+MODEL_PATH = Path(os.environ.get("MODEL_PATH", "models/model.pkl"))
 
 app = FastAPI(title="Accounting Fraud Detection API")
 model = joblib.load(MODEL_PATH)
